@@ -34,7 +34,9 @@ export interface developer() {
 
 ### Software
 
-[![My Skills](https://skillicons.dev/icons?i=git,github,gitlab,linux,windows,maven,spring,kafka,angular,postman,docker,firebase,bootstrap,tailwind,pr,ps,ae)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=git,github,gitlab,linux,windows,maven,spring,kafka,angular,postman)](https://skillicons.dev)
+
+[![My Skills](https://skillicons.dev/icons?i=docker,firebase,bootstrap,tailwind,pr,ps,ae)](https://skillicons.dev)
 
 <p>
 	
