@@ -30,11 +30,11 @@ export interface developer() {
 
 <p>
   
-[![My Skills](https://skillicons.dev/icons?i=java,mysql,py,ts,mongodb,js,html,css,cs,bash,bootstrap)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=java,mysql,py,ts,mongodb,js,html,css,cs,bash)](https://skillicons.dev)
 
 ### Software
 
-[![My Skills](https://skillicons.dev/icons?i=git,github,gitlab,linux,windows,maven,spring,kafka,angular,postman,firebase,pr,ps,ae)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=git,github,gitlab,linux,windows,maven,spring,kafka,angular,postman,docker,firebase,bootstrap,tailwind,pr,ps,ae)](https://skillicons.dev)
 
 <p>
 	
